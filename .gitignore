@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+_e2e_cookie.json
+_manual_cookie.json
+_captcha_*.json
+_captcha_frame.html
+_sig_*.json
+_input_diag.json
+_dd_c.js
+_*.html
+*.log
